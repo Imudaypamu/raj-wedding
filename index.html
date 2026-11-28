@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Raj Kiran ✝ Sushma · Wedding Invitation · 12 December 2026</title>
+  <meta name="description" content="Christian wedding invitation of Chi. Pamu Raj Kiran & Chi.La.Sou. Kokkiri Sushma — Saturday, 12 December 2026, 10:00 AM, CSI Church, Kocherla, Eluru Dist.">
+  <meta property="og:title" content="Raj Kiran ✝ Sushma — Wedding Invitation">
+  <meta property="og:description" content="Saturday, 12 December 2026 · 10:00 AM · CSI Church, Kocherla Village, Kalidindi Mandal, Eluru Dist, Andhra Pradesh">
+  <meta name="theme-color" content="#f7efe0">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 90'><path fill='%23c9a24a' d='M24 0h12v24h24v12H36v54H24V36H0V24h24z'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Noto+Serif+Telugu:wght@400;500;700&family=Ramaraja&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <div class="progress" id="progress"></div>
+
+  <!-- Language switch -->
+  <button class="lang-toggle" id="langToggle" role="switch" aria-checked="false" aria-label="Switch language: English / Telugu">
+    <span class="opt opt-en">EN</span>
+    <span class="opt opt-te">తెలుగు</span>
+    <span class="knob"></span>
+  </button>
+
+  <!-- Heavenly background -->
+  <div class="heaven" aria-hidden="true">
+    <div class="sky"></div>
+    <div class="rays"></div>
+    <div class="clouds" id="clouds">
+      <div class="cloud c1"></div>
+      <div class="cloud c2"></div>
+      <div class="cloud c3"></div>
+      <div class="cloud c4"></div>
+      <div class="cloud c5"></div>
+    </div>
+    <canvas id="sparkles"></canvas>
+  </div>
+
+  <!-- Gates of heaven intro -->
+  <div class="gate" id="gate">
+    <div class="gate-light"></div>
+    <div class="door door-left"><div class="door-arch"></div><div class="door-handle"></div></div>
+    <div class="door door-right"><div class="door-arch"></div><div class="door-handle"></div></div>
+    <div class="gate-content">
+      <div class="halo-cross">
+        <span class="halo"></span>
+        <svg class="cross" viewBox="0 0 60 90" aria-hidden="true"><path d="M24 0h12v24h24v12H36v54H24V36H0V24h24z"/></svg>
+      </div>
+      <p class="gate-kicker" data-i18n="gateKicker">Wedding Invitation</p>
+      <h1 class="gate-names"><span data-i18n="groomShort">Raj Kiran</span> <em>&amp;</em> <span data-i18n="brideShort">Sushma</span></h1>
+      <p class="gate-sub" data-i18n="together">Together with their families</p>
+      <p class="gate-date">12 · 12 · 2026</p>
+      <button class="btn btn-gold pulse" id="openBtn" data-i18n="gateBtn">Open Invitation</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="dove dove-1" aria-hidden="true"><svg viewBox="0 0 100 60"><path class="tail" d="M12 38 2 30l4 10-4 9z"/><path d="M12 38c14-8 34-9 48-4 9-5 19-7 32-5-8 4-14 8-22 11-10 10-30 12-48 6-5-2-8-4-10-8z"/><path class="wing" d="M40 35c2-16 13-28 32-33-7 12-10 22-12 33z"/></svg></div>
+      <div class="dove dove-2" aria-hidden="true"><svg viewBox="0 0 100 60"><path class="tail" d="M12 38 2 30l4 10-4 9z"/><path d="M12 38c14-8 34-9 48-4 9-5 19-7 32-5-8 4-14 8-22 11-10 10-30 12-48 6-5-2-8-4-10-8z"/><path class="wing" d="M40 35c2-16 13-28 32-33-7 12-10 22-12 33z"/></svg></div>
+
+      <div class="hero-card">
+        <div class="halo-cross small">
+          <span class="halo"></span>
+          <svg class="cross" viewBox="0 0 60 90" aria-hidden="true"><path d="M24 0h12v24h24v12H36v54H24V36H0V24h24z"/></svg>
+        </div>
+        <p class="blessing h-anim" style="--d:.2s" data-i18n="blessing">In the name of our Lord Jesus Christ</p>
+        <p class="lead h-anim" style="--d:.45s" data-i18n="inviteLead">By the abundant grace of God, we joyfully invite you to the holy matrimony of</p>
+
+        <h2 class="name h-anim" style="--d:.8s" data-i18n="groomShort">Raj Kiran</h2>
+        <p class="weds h-anim" style="--d:1.05s"><span class="line"></span><span data-i18n="weds">weds</span><span class="line"></span></p>
+        <h2 class="name h-anim" style="--d:1.3s" data-i18n="brideShort">Sushma</h2>
+
+        <p class="hero-date h-anim" style="--d:1.65s" data-i18n="heroDate">Saturday · 12 December 2026 · 10:00 AM</p>
+        <p class="hero-venue h-anim" style="--d:1.85s" data-i18n="heroVenue">CSI Church, Kocherla</p>
+      </div>
+
+      <a href="#verse" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- VERSE -->
+    <section class="verse" id="verse">
+      <div class="verse-inner reveal">
+        <span class="quote-mark">“</span>
+        <p class="verse-text" data-i18n="verseText">What therefore God hath joined together, let not man put asunder.</p>
+        <p class="verse-ref" data-i18n="verseRef">— Mark 10:9</p>
+      </div>
+    </section>
+
+    <!-- COUPLE -->
+    <section class="couple">
+      <h3 class="section-title reveal" data-i18n="coupleTitle">The Blessed Couple</h3>
+      <div class="couple-grid">
+        <article class="person glass reveal from-left">
+          <div class="monogram"><span>R</span></div>
+          <p class="role" data-i18n="groomRole">The Groom</p>
+          <h4 data-i18n="groomName">Chi. Pamu Raj Kiran</h4>
+          <p class="parents" data-i18n="groomParents">S/o Sri. Pamu Kantha Rao<br>&amp; Smt. Lakshmamma</p>
+        </article>
+
+        <div class="rings reveal" aria-hidden="true">
+          <svg viewBox="0 0 90 60"><circle cx="32" cy="32" r="20"/><circle cx="58" cy="32" r="20"/><path class="gem" d="M32 6l4 5-4 5-4-5z"/></svg>
+        </div>
+
+        <article class="person glass reveal from-right">
+          <div class="monogram"><span>S</span></div>
+          <p class="role" data-i18n="brideRole">The Bride</p>
+          <h4 data-i18n="brideName">Chi.La.Sou. Kokkiri Sushma</h4>
+          <p class="parents" data-i18n="brideParents">D/o Sri. Kokkiri Raj Kumar<br>&amp; Smt. Rajeswari</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="countdown">
+      <h3 class="section-title reveal" data-i18n="countTitle">Counting down to the blessed day</h3>
+      <div class="timer reveal" id="timer">
+        <div class="unit"><span class="num" id="cd-d">00</span><small data-i18n="days">Days</small></div>
+        <div class="unit"><span class="num" id="cd-h">00</span><small data-i18n="hours">Hours</small></div>
+        <div class="unit"><span class="num" id="cd-m">00</span><small data-i18n="minutes">Minutes</small></div>
+        <div class="unit"><span class="num" id="cd-s">00</span><small data-i18n="seconds">Seconds</small></div>
+      </div>
+      <p class="married" id="married" hidden data-i18n="married">Praise the Lord — they are now husband &amp; wife!</p>
+      <div class="save-actions reveal">
+        <a class="btn btn-gold" id="calMain" target="_blank" rel="noopener" data-i18n="addGcal">Add to Google Calendar</a>
+        <button class="btn btn-ghost" id="icsBtn" data-i18n="downloadIcs">Download calendar file</button>
+        <button class="btn btn-ghost" id="waShare" data-i18n="waShare">Share on WhatsApp</button>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="events">
+      <h3 class="section-title reveal" data-i18n="eventsTitle">Wedding Day</h3>
+      <div class="timeline">
+        <article class="event glass reveal">
+          <div class="event-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 1.5v4M10 3.5h4M12 6 5 11.5V22h14V11.5L12 6zM10 22v-5a2 2 0 0 1 4 0v5M3 22h18"/></svg>
+          </div>
+          <p class="event-time">10:00 AM</p>
+          <h4 data-i18n="wedTitle">Holy Matrimony</h4>
+          <p class="event-when" data-i18n="wedTime">Saturday, 12 December 2026 · 10:00 AM</p>
+          <p class="event-where" data-i18n="venueFull">CSI Church, Kocherla Village,<br>Kalidindi Mandal, Eluru Dist, Andhra Pradesh</p>
+          <div class="officiant">
+            <p class="label" data-i18n="officiatedBy">Solemnised by</p>
+            <p data-i18n="officiants">Rev. P. Sangeetha Rao<br>&amp; Dasari Nelson</p>
+          </div>
+          <a class="btn btn-ghost" id="calWedding" target="_blank" rel="noopener" data-i18n="addCal">Add to Calendar</a>
+        </article>
+
+        <article class="event glass reveal">
+          <div class="event-icon">
+            <svg viewBox="0 0 24 24"><path d="M3 15h18M4 15a8 8 0 0 1 16 0M12 7V5M10 5h4M2 19h20"/></svg>
+          </div>
+          <p class="event-time">12:30 PM</p>
+          <h4 data-i18n="lunchTitle">Wedding Lunch</h4>
+          <p class="event-when" data-i18n="lunchTime">Saturday, 12 December 2026 · 12:30 PM</p>
+          <p class="event-where" data-i18n="venueFull">CSI Church, Kocherla Village,<br>Kalidindi Mandal, Eluru Dist, Andhra Pradesh</p>
+          <p class="event-note" data-i18n="lunchNote">Please stay and share a festive meal with us.</p>
+          <a class="btn btn-ghost" id="calLunch" target="_blank" rel="noopener" data-i18n="addCal">Add to Calendar</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- RSVP GAME -->
+    <section class="rsvp" id="rsvp">
+      <div class="rsvp-card glass reveal">
+        <h3 class="section-title" data-i18n="rsvpTitle">Will you bless us with your presence?</h3>
+        <p class="rsvp-sub" data-i18n="rsvpSub">Tell us below — but choose wisely 😉</p>
+
+        <div class="arena" id="arena">
+          <button class="btn btn-gold btn-yes" id="yesBtn" data-i18n="yes">Yes, I'll be there!</button>
+          <button class="btn btn-no" id="noBtn" data-i18n="no">Sorry, can't come</button>
+        </div>
+        <p class="tease" id="tease" aria-live="polite"></p>
+
+        <div class="thanks" id="thanks" hidden>
+          <div class="thanks-cross">
+            <svg class="cross" viewBox="0 0 60 90" aria-hidden="true"><path d="M24 0h12v24h24v12H36v54H24V36H0V24h24z"/></svg>
+          </div>
+          <h4 data-i18n="thanksTitle">Praise God! See you there 🙏</h4>
+          <p data-i18n="thanksText">Your presence will make our joy complete.</p>
+          <form class="rsvp-form" id="rsvpForm">
+            <input type="text" id="guestName" data-i18n-ph="namePh" placeholder="Your name" required>
+            <label class="guests">
+              <span data-i18n="guestsLabel">Guests</span>
+              <span class="stepper">
+                <button type="button" id="minus" aria-label="Fewer guests">−</button>
+                <output id="guestCount">1</output>
+                <button type="button" id="plus" aria-label="More guests">+</button>
+              </span>
+            </label>
+            <button class="btn btn-gold" type="submit" data-i18n="sendRsvp">Send RSVP on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLESS THE COUPLE -->
+    <section class="bless">
+      <div class="bless-card glass reveal">
+        <h3 class="section-title" data-i18n="blessTitle">Bless the Couple</h3>
+        <p class="bless-sub" data-i18n="blessSub">Tap the dove to send your prayers and blessings — as many times as you like!</p>
+        <button class="bless-btn" id="blessBtn" aria-label="Send blessing">
+          <span class="bless-ring"></span>
+          <svg viewBox="0 0 100 60" aria-hidden="true"><path d="M12 38 2 30l4 10-4 9z"/><path d="M12 38c14-8 34-9 48-4 9-5 19-7 32-5-8 4-14 8-22 11-10 10-30 12-48 6-5-2-8-4-10-8z"/><path d="M40 35c2-16 13-28 32-33-7 12-10 22-12 33z"/></svg>
+        </button>
+        <p class="bless-count"><span data-i18n="blessCount">Your blessings</span> <strong id="blessNum">0</strong></p>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="location">
+      <h3 class="section-title reveal" data-i18n="locTitle">Find the Church</h3>
+      <div class="loc-grid">
+        <div class="map glass reveal from-left">
+          <iframe title="Map: CSI Church, Kocherla" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=CSI%20Church%20Kocherla%20Kalidindi%20Eluru&z=14&output=embed"></iframe>
+        </div>
+        <div class="qr-card glass reveal from-right">
+          <div class="qr-frame"><div id="qr"></div></div>
+          <p class="qr-caption" data-i18n="scanQR">Scan to open the location in Google Maps</p>
+          <p class="qr-address" data-i18n="venueFull">CSI Church, Kocherla Village,<br>Kalidindi Mandal, Eluru Dist, Andhra Pradesh</p>
+          <a class="btn btn-gold" id="dirBtn" target="_blank" rel="noopener" data-i18n="directions">Get Directions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAMILY -->
+    <section class="family">
+      <div class="family-card glass reveal">
+        <h3 class="section-title" data-i18n="familyTitle">With Love &amp; Prayers</h3>
+        <p data-i18n="familyText">Your gracious presence and blessings will make this day complete. Kindly join us to witness this sacred union and bless the couple.</p>
+        <p class="label" data-i18n="inviters">Invited by</p>
+        <p class="hosts" data-i18n="hosts">Sri. Pamu Kantha Rao &amp; Smt. Lakshmamma<br>and family</p>
+        <button class="btn btn-ghost" id="shareBtn" data-i18n="share">Share Invitation</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <svg class="cross" viewBox="0 0 60 90" aria-hidden="true"><path d="M24 0h12v24h24v12H36v54H24V36H0V24h24z"/></svg>
+    <p class="foot-verse" data-i18n="footVerse">“Love never fails.” — 1 Corinthians 13:8</p>
+    <p class="foot-names"><span data-i18n="groomShort">Raj Kiran</span> &amp; <span data-i18n="brideShort">Sushma</span></p>
+    <p class="foot-date">12 · 12 · 2026</p>
+    <p class="foot-family" data-i18n="footFamily">With love,<br>the Pamu family &amp; the Kokkiri family</p>
+  </footer>
+
+  <div id="burst" aria-hidden="true"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
